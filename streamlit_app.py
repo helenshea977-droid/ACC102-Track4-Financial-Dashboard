@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 
 # 读取数据
-df = pd.read_csv("D:/year2/ACC102/Track4/final_data.csv")
+df = pd.read_csv("final_data.csv")
 
 # 页面设置
 st.set_page_config(page_title="AAPL财务分析工具", layout="wide")
